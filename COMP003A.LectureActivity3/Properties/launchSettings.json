@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "COMP003A.LectureActivity3": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
